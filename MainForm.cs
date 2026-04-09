@@ -25,8 +25,8 @@ namespace EasyTierManager
         private const string NameConfigKey = "Name";
         private const string CodeConfigKey = "Code";
         // 默认值定义
-        private const string DefaultServerAddress = "api.vatcp.cn";
-        private const string DefaultServerName = "renson";
+        private const string DefaultServerAddress = "api.xxxxxx.cn";
+        private const string DefaultServerName = "xxxxxxxx";
         private const string DefaultCode = "";
 
         // 控件声明（已删除txtCode编码输入框）
@@ -557,7 +557,7 @@ namespace EasyTierManager
             var infoLabel = new Label
             {
                 Dock = DockStyle.Bottom,
-                Text = "© 2025 九江友和信息技术服务有限公司",
+                Text = "© 2025 xxxx信息技术服务有限公司",
                 Font = new Font("Microsoft YaHei", 9),
                 ForeColor = Color.FromArgb(120, 120, 120),
                 TextAlign = ContentAlignment.MiddleCenter,
