@@ -1,0 +1,28 @@
+# 此工作流将构建一个 .NET 项目
+# 有关更多信息，请参阅：https://docs.github.com/en/actions/automating-builds-and-tests/building-and-testing-net
+
+名称: .NET
+
+启用:
+推送:
+分支: [ "main" ]
+拉取请求:
+分支: [ "main" ]
+
+作业:
+构建:
+
+运行于: ubuntu-latest
+
+步骤:
+    - uses: actions/checkout@v4
+    - 名称: 设置 .NET
+用途: 操作/设置-dotnet@v4
+      with:
+        dotnet-version: 8.0.x
+    - name: Restore dependencies
+      run: dotnet restore
+    - name: Build
+      run: dotnet build --no-restore
+    - name: Test
+      run: dotnet test --no-build --verbosity normal
